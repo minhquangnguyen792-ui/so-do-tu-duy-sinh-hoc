@@ -1783,12 +1783,12 @@
       <!-- MERGED RIGHT CARD (FOR THE 7 NON-HUMAN SECTIONS) -->
       <article class="surr-card surr-right-merged" id="surr-right-merged">
         <div class="merged-block">
-          <div class="surr-kicker"><span>Cấu tạo & Đặc điểm</span></div>
+          <div class="surr-kicker"><span id="merged-label-1">Cấu tạo & Đặc điểm</span></div>
           <p class="surr-text" id="merged-mech-text"></p>
         </div>
         <div class="merged-divider"></div>
         <div class="merged-block">
-          <div class="surr-kicker"><span>Cơ chế & Quá trình</span></div>
+          <div class="surr-kicker"><span id="merged-label-2">Cơ chế & Quá trình</span></div>
           <p class="surr-text" id="merged-chem-text"></p>
           <div class="surr-formula" id="merged-formula"></div>
         </div>
@@ -1917,7 +1917,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Đáy nước ngọt & biển", sceneAccent: "#38bdf8",
         parts: [
           {
-            name: "Tấm mang lọc thức ăn", sub: "Mang có lông rung và dịch nhầy giữ vụn hữu cơ, sinh vật nhỏ từ nước",
+            name: "Tấm mang lọc thức ăn", label1: "Cấu tạo & Hoạt động lọc", label2: "Tách nước & Giữ thức ăn", sub: "Mang có lông rung và dịch nhầy giữ vụn hữu cơ, sinh vật nhỏ từ nước",
             x: 50, y: 55, r: 24,
             refImg: A("assets/ref_clam.jpg"), refCap: "Sơ đồ ăn lọc qua tấm mang ở trai",
             mech: "Tấm mang xếp lớp phủ đầy lông rung liên tục lọc dòng nước chảy qua, giữ lại các sinh vật phù du và vụn hữu cơ trong lớp dịch nhầy.",
@@ -1926,7 +1926,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "filterFlow", mechCap: "Tấm mang giữ hạt thức ăn trong dịch nhầy"
           },
           {
-            name: "Ống hút nước vào & nước ra", sub: "Tạo dòng nước liên tục mang thức ăn đi qua khoang áo của trai",
+            name: "Ống hút nước vào & nước ra", label1: "Cơ chế tạo dòng nước", label2: "Vai trò kép", sub: "Tạo dòng nước liên tục mang thức ăn đi qua khoang áo của trai",
             x: 84, y: 58, r: 22,
             refImg: A("assets/ref_clam.jpg"), refCap: "Dòng nước vào mang thức ăn và nước ra ở trai",
             mech: "Hoạt động của lông rung trên mang hút dòng nước giàu phù du đi vào qua ống hút (dưới) và đẩy nước đã lọc ra qua ống thoát (trên).",
@@ -1935,7 +1935,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "filterFlow", mechCap: "Dòng nước vào và ra liên tục qua hai ống"
           },
           {
-            name: "Miệng & Đường cuốn thức ăn", sub: "Cuốn các phân tử thức ăn trong dịch nhầy vào miệng và ống tiêu hóa",
+            name: "Miệng & Đường cuốn thức ăn", label1: "Cách thu gom thức ăn", label2: "Chuyển vào tiêu hóa", sub: "Cuốn các phân tử thức ăn trong dịch nhầy vào miệng và ống tiêu hóa",
             x: 20, y: 46, r: 22,
             refImg: A("assets/ref_clam.jpg"), refCap: "Các phân tử thức ăn trong dịch nhầy cuốn vào miệng trai",
             mech: "Các tấm miệng có lông rung gom các phân tử thức ăn bám trong dịch nhầy từ tấm mang và cuốn trực tiếp vào miệng.",
@@ -1953,7 +1953,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Vườn hoa hoàng hôn", sceneAccent: "#fbbf24",
         parts: [
           {
-            name: "Vòi chích / Vòi hút dịch", sub: "Cơ quan miệng biến đổi dạng ống dài chuyên đục lỗ & hút dịch",
+            name: "Vòi chích / Vòi hút dịch", label1: "Cấu tạo cơ quan miệng", label2: "Hỗ trợ khi hút dịch", sub: "Cơ quan miệng biến đổi dạng ống dài chuyên đục lỗ & hút dịch",
             x: 50, y: 54, r: 22,
             refImg: A("assets/ref_mosquito.jpg"), refCap: "Vòi chích lỗ và hút máu ở muỗi cái",
             mech: "Miệng biến đổi thành vòi nhọn (muỗi cái đục lỗ da hút máu, rệp chích mạch rây) hoặc vòi cuộn dài (bướm hút mật).",
@@ -1962,7 +1962,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "fluidSuck", mechCap: "Dịch lỏng dâng lên trong ống vòi nhờ lực hút"
           },
           {
-            name: "Nguồn dịch dinh dưỡng", sub: "Mật hoa, nhựa cây hoặc máu động vật giàu chất hòa tan",
+            name: "Nguồn dịch dinh dưỡng", label1: "Đặc điểm thức ăn", label2: "Thành phần & Lợi thế", sub: "Mật hoa, nhựa cây hoặc máu động vật giàu chất hòa tan",
             x: 50, y: 78, r: 20,
             refImg: A("assets/ref_mosquito.jpg"), refCap: "Muỗi cái chích hút dịch lỏng từ động vật",
             mech: "Thức ăn đã ở sẵn dạng lỏng nên không cần răng nhai hay nghiền cơ học.",
@@ -1971,7 +1971,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "fluidSuck", mechCap: "Hút trực tiếp dịch dinh dưỡng hòa tan"
           },
           {
-            name: "Bơm hầu & Diều chứa dịch", sub: "Tạo áp suất âm hút mạnh và dự trữ dịch lỏng",
+            name: "Bơm hầu & Diều chứa dịch", label1: "Hoạt động bơm hút", label2: "Chức năng của diều", sub: "Tạo áp suất âm hút mạnh và dự trữ dịch lỏng",
             x: 34, y: 30, r: 22,
             refImg: A("assets/ref_mosquito.jpg"), refCap: "Cơ chế chích hút dịch ở muỗi",
             mech: "Cơ hầu co giãn nhịp nhàng như chiếc bơm hút dịch lên diều chứa.",
@@ -1989,7 +1989,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Rừng & Thảo nguyên", sceneAccent: "#4ade80",
         parts: [
           {
-            name: "Vòi voi lấy thức ăn thực vật", sub: "Cấu tạo linh hoạt để bứt lá, cuộn cỏ và đưa vào miệng",
+            name: "Vòi voi lấy thức ăn thực vật", label1: "Cơ quan lấy & nghiền thức ăn", label2: "Đặc điểm tiêu hóa thực vật", sub: "Cấu tạo linh hoạt để bứt lá, cuộn cỏ và đưa vào miệng",
             x: 30, y: 48, r: 24,
             refImg: A("assets/user_elephant.jpg"), refCap: "Voi dùng vòi bứt lá cây trên cao đưa vào miệng",
             mech: "Vòi voi dài và khỏe giúp bẻ cành, hái quả, cuộn bó cỏ đưa vào miệng; răng hàm phẳng nghiền nát thực vật.",
@@ -1998,7 +1998,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "solidBite", mechCap: "Nghiền cơ học thức ăn thực vật rắn"
           },
           {
-            name: "Răng nanh & Hàm hổ cắn xé", sub: "Cắn giữ con mồi, xé thịt thành miếng và nuốt",
+            name: "Răng nanh & Hàm hổ cắn xé", label1: "Bộ răng chuyên hóa ăn thịt", label2: "Tiêu hóa hóa học protein", sub: "Cắn giữ con mồi, xé thịt thành miếng và nuốt",
             x: 72, y: 56, r: 24,
             refImg: A("assets/ref_tiger.jpg"), refCap: "Hổ dùng răng sắc nhọn cắn, xé thịt và nuốt",
             mech: "Răng nanh nhọn giữ chặt mồi, răng ăn thịt sắc như kéo cắt xé khối thịt lớn thành miếng nhỏ.",
@@ -2007,7 +2007,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "solidBite", mechCap: "Hàm khỏe cắn xé con mồi kích cỡ lớn"
           },
           {
-            name: "Đa dạng kích cỡ thức ăn", sub: "Mỗi loài tiến hóa cơ quan lấy ăn phù hợp thức ăn của mình",
+            name: "Đa dạng kích cỡ thức ăn", label1: "Sự đa dạng cách lấy ăn", label2: "Ý nghĩa biến đổi cơ học", sub: "Mỗi loài tiến hóa cơ quan lấy ăn phù hợp thức ăn của mình",
             x: 50, y: 24, r: 20,
             refImg: A("assets/ref_tiger.jpg"), refCap: "Động vật ăn thức ăn rắn kích cỡ lớn (Hổ)",
             mech: "Động vật ăn rắn có nhiều cách lấy ăn khác nhau: vòi (voi), răng sắc (hổ), mỏ (chim), tay & răng (người).",
@@ -2025,7 +2025,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Bào tương vi mô", sceneAccent: "#c084fc",
         parts: [
           {
-            name: "Màng tế bào & Thực bào", sub: "Lõm màng bao bọc mảnh thức ăn siêu nhỏ vào trong tế bào",
+            name: "Màng tế bào & Thực bào", label1: "Cơ chế lấy thức ăn", label2: "Giới hạn kích cỡ mồi", sub: "Lõm màng bao bọc mảnh thức ăn siêu nhỏ vào trong tế bào",
             x: 24, y: 46, r: 22,
             refImg: A("assets/no_organ.jpg"), refCap: "Thực bào tạo không bào tiêu hóa ở Thân lỗ / trùng biến hình",
             mech: "Ở ngành Thân lỗ, tế bào cổ áo có roi tạo dòng nước và thực bào mảnh vụn thức ăn nhỏ.",
@@ -2034,7 +2034,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "phago", mechCap: "Màng tế bào lõm vào bao lấy mảnh thức ăn"
           },
           {
-            name: "Không bào tiêu hóa", sub: "Túi chứa mảnh thức ăn ở bên trong bào tương tế bào",
+            name: "Không bào tiêu hóa", label1: "Hình thành & Di chuyển", label2: "Vai trò phân giải nội bào", sub: "Túi chứa mảnh thức ăn ở bên trong bào tương tế bào",
             x: 52, y: 48, r: 22,
             refImg: A("assets/no_organ.jpg"), refCap: "Tiêu hóa hoàn toàn diễn ra bên trong tế bào",
             mech: "Tách khỏi màng sinh chất và di chuyển vào trong tế bào chất.",
@@ -2043,7 +2043,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "phago", mechCap: "Không bào tiêu hóa tiếp nhận enzyme thủy phân"
           },
           {
-            name: "Lysosome tiết enzyme", sub: "Bào quan mang enzyme thủy phân hòa màng vào không bào",
+            name: "Lysosome tiết enzyme", label1: "Quá trình dung hợp", label2: "Tác dụng của enzyme", sub: "Bào quan mang enzyme thủy phân hòa màng vào không bào",
             x: 72, y: 34, r: 20,
             refImg: A("assets/no_organ.jpg"), refCap: "Enzyme lysosome phân giải chất dinh dưỡng",
             mech: "Lysosome tiến lại gần, dung hợp màng và giải phóng enzyme vào khoang không bào.",
@@ -2052,7 +2052,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "phago", mechCap: "Lysosome phóng thích enzyme vào không bào"
           },
           {
-            name: "Hấp thụ & Xuất bào chất thải", sub: "Chất đơn giản thấm vào bào tương, cặn thải ra ngoài",
+            name: "Hấp thụ & Xuất bào chất thải", label1: "Hấp thụ & Thải bã", label2: "Hạn chế tiến hóa", sub: "Chất đơn giản thấm vào bào tương, cặn thải ra ngoài",
             x: 62, y: 74, r: 20,
             refImg: A("assets/no_organ.jpg"), refCap: "Hấp thụ trực tiếp qua màng không bào",
             mech: "Chất dinh dưỡng đi trực tiếp vào tế bào chất để sử dụng; bã không tiêu được thải ra ngoài bằng xuất bào.",
@@ -2070,7 +2070,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Hồ thủy sinh nước ngọt", sceneAccent: "#34d399",
         parts: [
           {
-            name: "Tua miệng bắt mồi", sub: "Tế bào gai làm tê liệt con mồi lớn hơn tế bào rồi đưa vào miệng",
+            name: "Tua miệng bắt mồi", label1: "Hoạt động bắt mồi", label2: "Ưu thế tiến hóa", sub: "Tế bào gai làm tê liệt con mồi lớn hơn tế bào rồi đưa vào miệng",
             x: 50, y: 20, r: 22,
             refImg: A("assets/ref_sac_8_2.jpg"), refCap: "Hình 8.2: Tiêu hóa trong túi tiêu hóa ở thủy tức",
             mech: "Tua miệng linh hoạt vây bắt mồi nhỏ trong nước và đẩy gọn qua lỗ miệng vào túi.",
@@ -2079,7 +2079,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "sacCycle", mechCap: "Đưa mồi vào khoang túi qua lỗ miệng"
           },
           {
-            name: "Lỗ miệng duy nhất", sub: "Đường vào của thức ăn đồng thời là đường thải chất cặn bã",
+            name: "Lỗ miệng duy nhất", label1: "Cấu trúc một lỗ thông", label2: "Nhược điểm", sub: "Đường vào của thức ăn đồng thời là đường thải chất cặn bã",
             x: 50, y: 36, r: 16,
             refImg: A("assets/ref_sac_8_2.jpg"), refCap: "Túi tiêu hóa chỉ có 1 lỗ thông ra ngoài (miệng)",
             mech: "Thức ăn đi vào và chất thải không tiêu hóa được đẩy ngược ra qua cùng 1 lỗ miệng.",
@@ -2088,7 +2088,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "sacCycle", mechCap: "Vào và ra chung một lỗ miệng"
           },
           {
-            name: "Khoang túi tiêu hóa (Ngoại bào)", sub: "Tế bào thành túi tiết enzyme phân giải mồi thành mảnh nhỏ",
+            name: "Khoang túi tiêu hóa (Ngoại bào)", label1: "Cấu tạo khoang túi", label2: "Tiêu hóa ngoại bào", sub: "Tế bào thành túi tiết enzyme phân giải mồi thành mảnh nhỏ",
             x: 50, y: 58, r: 22,
             refImg: A("assets/ref_sac_8_2.jpg"), refCap: "Tiêu hóa ngoại bào trong lòng túi tiêu hóa",
             mech: "Khoang rỗng hình túi chứa con mồi và dịch tiêu hóa.",
@@ -2097,7 +2097,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "sacCycle", mechCap: "Enzyme ngoại bào cắt nhỏ con mồi trong lòng túi"
           },
           {
-            name: "Tế bào thành túi (Nội bào)", sub: "Thực bào các mảnh thức ăn nhỏ và hoàn tất tiêu hóa nội bào",
+            name: "Tế bào thành túi (Nội bào)", label1: "Thực bào mảnh thức ăn", label2: "Hoàn tất tiêu hóa nội bào", sub: "Thực bào các mảnh thức ăn nhỏ và hoàn tất tiêu hóa nội bào",
             x: 50, y: 78, r: 20,
             refImg: A("assets/ref_sac_8_2.jpg"), refCap: "Các mảnh thức ăn tiếp tục tiêu hóa nội bào",
             mech: "Tế bào thành túi vươn chân giả thực bào các mảnh thức ăn đã cắt nhỏ.",
@@ -2179,7 +2179,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Niêm mạc nhung mao ruột", sceneAccent: "#fb7185",
         parts: [
           {
-            name: "Nơi hấp thụ chủ yếu: Ruột non", sub: "Cấu tạo thích nghi đạt diện tích hấp thụ cực lớn 250–300 m²",
+            name: "Nơi hấp thụ chủ yếu: Ruột non", label1: "Cấu tạo tăng diện tích hấp thụ", label2: "Hệ mạch & Hiệu quả hấp thụ", sub: "Cấu tạo thích nghi đạt diện tích hấp thụ cực lớn 250–300 m²",
             x: 50, y: 26, r: 22,
             refImg: A("assets/pdf_absorb_s1.jpg"), refCap: "Cấu tạo thích nghi: nếp gấp, lông ruột (Villi) & vi nhung mao",
             mech: "Niêm mạc ruột non có rất nhiều nếp gấp, lông ruột (villi) và vi nhung mao làm tăng diện tích hấp thụ lên 250–300 m² (bằng một sân tennis).",
@@ -2188,7 +2188,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "villiAbsorb", mechCap: "Hấp thụ tối đa qua bề mặt vi nhung mao"
           },
           {
-            name: "Các chất dinh dưỡng được hấp thụ", sub: "Sản phẩm cuối cùng của quá trình tiêu hóa tại ruột non",
+            name: "Các chất dinh dưỡng được hấp thụ", label1: "Vị trí hấp thụ", label2: "Nhóm chất được hấp thụ", sub: "Sản phẩm cuối cùng của quá trình tiêu hóa tại ruột non",
             x: 24, y: 50, r: 22,
             refImg: A("assets/pdf_absorb_s2.jpg"), refCap: "5 nhóm chất dinh dưỡng được hấp thụ qua tế bào niêm mạc ruột",
             mech: "Diễn ra chủ yếu ở ruột non xuyên qua lớp tế bào biểu mô niêm mạc ruột vào hệ tuần hoàn.",
@@ -2197,7 +2197,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "villiAbsorb", mechCap: "Các phân tử đơn giản đi qua tế bào niêm mạc"
           },
           {
-            name: "Cơ chế & Hai con đường vận chuyển", sub: "Thụ động vs Chủ động · Đường máu & Đường bạch huyết",
+            name: "Cơ chế & Hai con đường vận chuyển", label1: "Hai cơ chế hấp thụ", label2: "Hai con đường vận chuyển", sub: "Thụ động vs Chủ động · Đường máu & Đường bạch huyết",
             x: 52, y: 58, r: 24,
             refImg: A("assets/pdf_absorb_s3.jpg"), refCap: "Hai con đường vận chuyển (Đường máu & Đường bạch huyết)",
             mech: "Vận chuyển thụ động: theo chênh lệch nồng độ, không tốn ATP (nước, glycerol, một số vitamin). Vận chuyển chủ động: cần chất mang + ATP (glucose, amino acid, ion khoáng).",
@@ -2206,7 +2206,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "villiAbsorb", mechCap: "Phân luồng vào mao mạch máu và mạch bạch huyết"
           },
           {
-            name: "Các cơ quan hấp thụ khác", sub: "Dạ dày và Ruột già hấp thụ bổ sung một lượng nhỏ",
+            name: "Các cơ quan hấp thụ khác", label1: "Hấp thụ tại Dạ dày", label2: "Tái hấp thụ tại Ruột già", sub: "Dạ dày và Ruột già hấp thụ bổ sung một lượng nhỏ",
             x: 78, y: 76, r: 22,
             refImg: A("assets/pdf_absorb_s4.jpg"), refCap: "Hấp thụ bổ sung tại Dạ dày và Ruột già (tài liệu PDF)",
             mech: "Dạ dày không có lông ruột và thức ăn chưa tiêu hóa hết nên chỉ hấp thụ lượng rất nhỏ: nước, rượu (cồn) và một số thuốc (như aspirin).",
@@ -2224,7 +2224,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
         sceneEnv: "Nội bào & Năng lượng ATP", sceneAccent: "#a78bfa",
         parts: [
           {
-            name: "Khái niệm Đồng hóa & Năng lượng ATP", sub: "Xây dựng chất sống và tích lũy năng lượng bên trong tế bào",
+            name: "Khái niệm Đồng hóa & Năng lượng ATP", label1: "Nguyên liệu đầu vào", label2: "Bản chất quá trình đồng hóa", sub: "Xây dựng chất sống và tích lũy năng lượng bên trong tế bào",
             x: 54, y: 34, r: 20,
             refImg: A("assets/assim.jpg"), refCap: "Ti thể tạo ATP cung cấp năng lượng cho quá trình đồng hóa",
             mech: "Tế bào tiếp nhận các chất đơn giản (axit amin, đường đơn, axit béo) từ máu và bạch huyết.",
@@ -2233,7 +2233,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "cellAnabolism", mechCap: "Tổng hợp đại phân tử phức tạp nhờ ATP"
           },
           {
-            name: "Chất bột đường (Carbohydrate)", sub: "Nguồn năng lượng chính và nhanh cho hoạt động hằng ngày & não bộ",
+            name: "Chất bột đường (Carbohydrate)", label1: "Cung cấp năng lượng nhanh", label2: "Dạng dự trữ năng lượng", sub: "Nguồn năng lượng chính và nhanh cho hoạt động hằng ngày & não bộ",
             x: 76, y: 22, r: 20,
             refImg: A("assets/app_plate_bal.jpg"), refCap: "Nguồn bột đường lành mạnh trong đĩa ăn cân bằng",
             mech: "Đường đơn (glucose) được tế bào dùng trực tiếp cho hô hấp tế bào tạo năng lượng vận động và duy trì thân nhiệt.",
@@ -2242,7 +2242,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "cellAnabolism", mechCap: "Chuyển hóa glucose thành năng lượng và glycogen"
           },
           {
-            name: "Chất đạm (Protein) & Xây dựng cấu trúc", sub: "Nguyên liệu chính xây dựng cơ bắp, mô, enzyme và hormone",
+            name: "Chất đạm (Protein) & Xây dựng cấu trúc", label1: "Xây dựng & Sửa chữa cấu trúc", label2: "Tăng trưởng & Phát triển", sub: "Nguyên liệu chính xây dựng cơ bắp, mô, enzyme và hormone",
             x: 68, y: 56, r: 22,
             refImg: A("assets/app_meal_clean.jpg"), refCap: "Nguồn protein giúp xây dựng & sửa chữa cấu trúc cơ thể",
             mech: "Xây dựng và sửa chữa cấu trúc: tạo chất sống, hình thành và phục hồi tế bào, cơ bắp, xương, da.",
@@ -2251,7 +2251,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "cellAnabolism", mechCap: "Lắp ráp chuỗi axit amin thành sợi protein cơ"
           },
           {
-            name: "Chất béo (Lipid) & Dự trữ năng lượng", sub: "Nguồn năng lượng đậm đặc ~9 kcal/g · Bảo vệ cơ quan",
+            name: "Chất béo (Lipid) & Dự trữ năng lượng", label1: "Dự trữ năng lượng & Bảo vệ", label2: "Cấu tạo màng & Hỗ trợ vitamin", sub: "Nguồn năng lượng đậm đặc ~9 kcal/g · Bảo vệ cơ quan",
             x: 78, y: 82, r: 20,
             refImg: A("assets/pdf_lipid_emul.jpg"), refCap: "Acid béo & Glycerol được đồng hóa thành lipid dự trữ",
             mech: "Cung cấp năng lượng đậm đặc (khoảng 9 kcal/g), tạo lớp đệm bảo vệ cơ quan nội tạng và giữ nhiệt.",
@@ -2260,7 +2260,7 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
             svg: "cellAnabolism", mechCap: "Tích lũy năng lượng đậm đặc dạng giọt lipid"
           },
           {
-            name: "Vitamin, Khoáng chất & Điều hòa hoạt động", sub: "Điều hòa chuyển hóa, miễn dịch · Phối hợp hormone & thần kinh",
+            name: "Vitamin, Khoáng chất & Điều hòa hoạt động", label1: "Vai trò Vitamin & Khoáng chất", label2: "Điều hòa bằng Enzyme & Hormone", sub: "Điều hòa chuyển hóa, miễn dịch · Phối hợp hormone & thần kinh",
             x: 24, y: 52, r: 22,
             refImg: A("assets/app_pyramid_std.jpg"), refCap: "Vitamin & khoáng chất cân bằng trong tháp dinh dưỡng",
             mech: "Vitamin và khoáng chất điều hòa chuyển hóa, hỗ trợ miễn dịch và duy trì cấu trúc cơ thể (canxi cho xương, sắt cho tạo máu).",
@@ -2534,6 +2534,8 @@ document.querySelectorAll('img[data-asset]').forEach(img => { img.src = A(img.da
       partMechText.textContent = p.mech;
       partChemText.textContent = p.chem;
       partFormula.textContent = p.formula;
+      document.getElementById("merged-label-1").textContent = p.label1 || "Đặc điểm";
+      document.getElementById("merged-label-2").textContent = p.label2 || "Cơ chế";
       document.getElementById("merged-mech-text").textContent = p.mech;
       document.getElementById("merged-chem-text").textContent = p.chem;
       document.getElementById("merged-formula").textContent = p.formula;
